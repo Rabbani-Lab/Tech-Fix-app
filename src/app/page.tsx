@@ -81,6 +81,30 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="contact-section shell" id="contact" aria-labelledby="contact-title">
+        <div className="contact-heading">
+          <p className="eyebrow">COME SAY HELLO</p>
+          <h2 id="contact-title">We’re here<br /><em>to help.</em></h2>
+        </div>
+        <div className="contact-details">
+          <a className="contact-item contact-phone" href={`tel:${shop.phone}`}>
+            <span>CALL US</span>
+            <strong>{shop.phone}</strong>
+          </a>
+          <div className="contact-item">
+            <span>FIND US</span>
+            <strong>{shop.location}</strong>
+          </div>
+          <div className="contact-item">
+            <span>OPENING HOURS</span>
+            <strong>{shop.hours}</strong>
+          </div>
+          <a className="button button-whatsapp" href={`https://wa.me/${shop.phone.replace(/\D/g, "")}`} target="_blank" rel="noreferrer">
+            Message us on WhatsApp <ArrowIcon />
+          </a>
+        </div>
+      </section>
+
       <footer className="site-footer shell">
         <a className="brand footer-brand" href="#top"><span className="brand-mark" aria-hidden="true">T</span><span>{shop.name}<small>DEVICE REPAIR</small></span></a>
         <p>Phone & laptop repair in {shop.location}</p>
@@ -89,3 +113,4 @@ export default function HomePage() {
     </main>
   );
 }
+

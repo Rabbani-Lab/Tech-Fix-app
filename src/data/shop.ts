@@ -8,7 +8,8 @@ export const shop = {
     "Water damage",
     "Laptop repair",
   ],
-  phone: null,
-  hours: null,
+  phone: "+971 4 000 0000",
+  hours: "Sat–Thu, 10am–10pm",
   prices: null,
 } as const;
+
