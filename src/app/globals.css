@@ -70,6 +70,16 @@ h2 em { letter-spacing: -1.5px; }
 .booking-status { color: #d5e9d7; font-size: 10px; font-weight: 600; letter-spacing: .4px; }
 .booking-action p { margin: 13px 0 0; color: #b9c9bd; font-size: 12px; line-height: 1.6; }
 .button-light { margin-top: 14px; color: var(--ink); background: var(--lime); }
+.contact-section { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; margin-bottom: 70px; padding: 40px; border: 1px solid var(--line); border-radius: 15px; background: var(--white); }
+.contact-heading .eyebrow { margin-bottom: 13px; }
+.contact-heading h2 { font-size: 38px; }
+.contact-details { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 18px; align-items: end; }
+.contact-item { display: flex; min-width: 0; flex-direction: column; gap: 8px; }
+.contact-item span { color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: 1.4px; }
+.contact-item strong { font-size: 14px; font-weight: 600; }
+.contact-phone strong { color: var(--green-deep); }
+.button-whatsapp { grid-column: 1 / -1; justify-self: start; color: var(--white); background: var(--green-deep); }
+.button-whatsapp:hover { background: #1b4932; }
 .site-footer { display: flex; min-height: 83px; align-items: center; justify-content: space-between; gap: 18px; border-top: 1px solid var(--line); }
 .footer-brand { font-size: 14px; }
 .footer-brand .brand-mark { width: 31px; height: 31px; border-radius: 10px; font-size: 18px; }
@@ -104,6 +114,11 @@ h2 em { letter-spacing: -1.5px; }
   .booking-mark { width: 52px; height: 52px; border-radius: 17px; font-size: 30px; }
   .booking-copy h2 { font-size: 34px; }
   .booking-action { padding: 18px 0 0; border-top: 1px solid #ffffff2b; border-left: 0; }
+  .contact-section { grid-template-columns: 1fr; gap: 23px; margin-bottom: 42px; padding: 24px 21px; }
+  .contact-heading h2 { font-size: 35px; }
+  .contact-details { grid-template-columns: 1fr; gap: 17px; }
+  .contact-item { gap: 5px; }
+  .button-whatsapp { grid-column: auto; justify-self: stretch; gap: 12px; margin-top: 3px; }
   .site-footer { min-height: 72px; flex-wrap: wrap; justify-content: space-between; padding-block: 12px; }
   .site-footer p { display: none; }
 }
@@ -112,3 +127,4 @@ h2 em { letter-spacing: -1.5px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
